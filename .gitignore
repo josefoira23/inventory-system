@@ -1,0 +1,14 @@
+# Node.js
+node_modules/
+package-lock.json
+
+# C#/.NET
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Angular
+/dist/
+/.angular/
